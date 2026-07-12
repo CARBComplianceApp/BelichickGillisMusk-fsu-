@@ -1,0 +1,6 @@
+{
+  "name": "CleanTruckCheck.app",
+  "description": "Professional, CARB-certified mobile Clean Truck Check (OBD/OVI) testing and compliance services for fleet operators and heavy-duty vehicle owners in Northern California, powered by NorCal CARB Mobile LLC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
